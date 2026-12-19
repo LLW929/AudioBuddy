@@ -1,0 +1,25 @@
+# 构建产物
+build/
+dist/
+AudioBuddy.spec
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# 本地测试截图（含桌面隐私，不随仓库发布）
+tests/shot4.png
+
+# 日志与临时文件
+*.log
+*.tmp
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,7 @@
+# AudioBuddy 运行依赖（Python 3.10+，Windows 10/11）
+comtypes>=1.4
+psutil>=5.9
+pystray>=0.19
+Pillow>=10.0
+websockets>=13.0
+pyinstaller>=6.0        # 仅打包需要

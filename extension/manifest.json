@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "AudioBuddy 标签页桥接",
+  "version": "1.0.0",
+  "description": "把浏览器标签页的发声状态上报给本机的 AudioBuddy（声音哨兵），仅使用 127.0.0.1 回环连接，不访问网络。",
+  "permissions": ["tabs", "alarms"],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
